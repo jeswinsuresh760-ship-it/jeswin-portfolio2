@@ -394,13 +394,49 @@ section h2 {
 }
 
 
-/* CV */
+/* CV SECTION */
 
-.cv-text {
-    font-size: 17px;
-    color: #e9ddff;
+.cv-card {
+    max-width: 550px;
+    margin: auto;
+    padding: 35px;
+    background: var(--card);
+    border-radius: 15px;
+    border-top: 5px solid var(--primary);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
 }
 
+.cv-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.cv-card h3 {
+    color: var(--light);
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.cv-card h4 {
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+.cv-card p {
+    color: #e9ddff;
+    margin-bottom: 20px;
+}
+
+.cv-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.cv-buttons .btn {
+    margin: 5px 0;
+}
 
 /* CONTACT FORM */
 
